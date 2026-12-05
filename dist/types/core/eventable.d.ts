@@ -360,7 +360,7 @@ export type PhotoSwipeFiltersMap = {
      * Modify the thumbnail element from which opening zoom animation starts or ends.
      * https://photoswipe.com/filters/#thumbel
      */
-    thumbEl: (thumbnail: HTMLElement | null | undefined, itemData: SlideData, index: number) => HTMLElement;
+    thumbEl: (thumbnail: HTMLElement | null | undefined, itemData: SlideData, index: number) => HTMLElement | null | undefined;
     /**
      * Modify the thumbnail bounds from which opening zoom animation starts or ends.
      * https://photoswipe.com/filters/#thumbbounds
@@ -943,7 +943,7 @@ declare class Eventable {
  * Modify a UI element that's being created.
  * https://photoswipe.com/filters/#uielement
  *
- * @prop {(thumbnail: HTMLElement | null | undefined, itemData: SlideData, index: number) => HTMLElement} thumbEl
+ * @prop {(thumbnail: HTMLElement | null | undefined, itemData: SlideData, index: number) => HTMLElement | null | undefined} thumbEl
  * Modify the thumbnail element from which opening zoom animation starts or ends.
  * https://photoswipe.com/filters/#thumbel
  *
