@@ -360,12 +360,12 @@ export type PhotoSwipeFiltersMap = {
      * Modify the thumbnail element from which opening zoom animation starts or ends.
      * https://photoswipe.com/filters/#thumbel
      */
-    thumbEl: (thumbnail: HTMLElement | null | undefined, itemData: SlideData, index: number) => HTMLElement;
+    thumbEl: (thumbnail: HTMLElement | null | undefined, itemData: SlideData, index: number) => HTMLElement | null | undefined;
     /**
      * Modify the thumbnail bounds from which opening zoom animation starts or ends.
      * https://photoswipe.com/filters/#thumbbounds
      */
-    thumbBounds: (thumbBounds: Bounds | undefined, itemData: SlideData, index: number) => Bounds;
+    thumbBounds: (thumbBounds: Bounds | undefined, itemData: SlideData, index: number) => Bounds | undefined;
     srcsetSizesWidth: (srcsetSizesWidth: number, content: Content) => number;
     preventPointerEvent: (preventPointerEvent: boolean, event: PointerEvent, pointerType: string) => boolean;
 };
@@ -943,11 +943,11 @@ declare class Eventable {
  * Modify a UI element that's being created.
  * https://photoswipe.com/filters/#uielement
  *
- * @prop {(thumbnail: HTMLElement | null | undefined, itemData: SlideData, index: number) => HTMLElement} thumbEl
+ * @prop {(thumbnail: HTMLElement | null | undefined, itemData: SlideData, index: number) => HTMLElement | null | undefined} thumbEl
  * Modify the thumbnail element from which opening zoom animation starts or ends.
  * https://photoswipe.com/filters/#thumbel
  *
- * @prop {(thumbBounds: Bounds | undefined, itemData: SlideData, index: number) => Bounds} thumbBounds
+ * @prop {(thumbBounds: Bounds | undefined, itemData: SlideData, index: number) => Bounds | undefined} thumbBounds
  * Modify the thumbnail bounds from which opening zoom animation starts or ends.
  * https://photoswipe.com/filters/#thumbbounds
  *
